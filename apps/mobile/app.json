@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "MtaaConnect",
+    "slug": "mtaaconnect",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "ke.mtaaconnect.app"
+    },
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#102e50"
+    }
+  }
+}
