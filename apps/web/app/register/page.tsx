@@ -21,7 +21,7 @@ export default function CustomerRegisterPage() {
     setBusy(true); setMsg("");
     const { data, error } = await supabase.auth.signUp({
       email: f.email.trim(), password: f.password,
-      options: { data: { full_name: f.name.trim(), phone: f.phone.trim() } },
+      options: { emailRedirectTo: `${window.location.origin}/account`, data: { full_name: f.name.trim(), phone: f.phone.trim() } },
     });
     setBusy(false);
     if (error) return setMsg(friendlyAuthError(error.message));

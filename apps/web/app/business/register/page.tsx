@@ -36,7 +36,7 @@ export default function BusinessRegisterPage() {
     setBusy(true); setError("");
     const { data, error: err } = await supabase.auth.signUp({
       email: form.email.trim(), password: form.password,
-      options: { data: { full_name: form.ownerName.trim(), phone: form.phone.trim(), business_name: form.businessName.trim(), category: form.category, location: form.location.trim() } },
+      options: { emailRedirectTo: `${window.location.origin}/account`, data: { full_name: form.ownerName.trim(), phone: form.phone.trim(), business_name: form.businessName.trim(), category: form.category, location: form.location.trim() } },
     });
     setBusy(false);
     if (err) return setError(friendlyAuthError(err.message));
